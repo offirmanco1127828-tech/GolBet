@@ -7,3 +7,5 @@ obj/
 appsettings.Development.json
 # Local SQLite database
 **/golbet.db
+Logs/*.db-shm
+*.db-wal
