@@ -9,3 +9,4 @@ appsettings.Development.json
 **/golbet.db
 Logs/*.db-shm
 *.db-wal
+GolBet.Web/Logs/
