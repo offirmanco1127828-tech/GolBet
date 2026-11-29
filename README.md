@@ -1,3 +1,22 @@
+## Últimos Módulos Implementados (Entrega Final)
+
+### Módulo 10: Registro estructurado (Serilog) y manejo centralizado de errores
+* Implementación de logging estructurado con **Serilog** (`Serilog.AspNetCore`) y generación de archivos rotativos en `GolBet.Web/Logs`.
+* Registro de eventos clave y excepciones en servicios críticos (`BetService` y `MatchService`).
+* Manejo centralizado de errores mediante `ErrorController`, modelos de excepción y vistas personalizadas **404** y **500**.
+
+### Módulo 9: Ciclo de vida del partido y liquidación de apuestas
+* Control de estados del partido (programado, en curso, finalizado) y registro de resultados.
+* Liquidación automática de apuestas ganadoras y perdedoras tras finalizar cada encuentro.
+* Acreditación de ganancias en el saldo de los usuarios ganadores.
+
+### Módulo 8: Gestión de apuestas y saldo de usuario
+* Creación y registro de apuestas sobre partidos disponibles.
+* Validación de saldo suficiente y actualización automática del balance al realizar una apuesta.
+* Consulta del historial de apuestas por usuario.
+
+---
+
 # GolBet — Módulo 7 resuelto
 
 Incluye la solución completa `GolBet.sln` con cuatro proyectos: Entities, Repositories, Services y Web. Incluye el módulo 6 más ASP.NET Core Identity: registro, inicio/cierre de sesión, saldo inicial de 100.000 FutCoins, roles `Apostador` y `Admin`, menú con nombre/saldo y autorización para las operaciones administrativas. También queda modelada la relación de apuestas y el índice único `(MatchId, UserId, Pick)` para el módulo posterior.
